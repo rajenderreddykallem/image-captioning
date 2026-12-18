@@ -1,0 +1,9 @@
+my_env/
+__pycache__/
+*.pyc
+.env
+.env.*
+captions.txt
+images/*.jpg
+images/*.jpeg
+images/*.png

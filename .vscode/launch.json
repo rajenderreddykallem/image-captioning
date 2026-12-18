@@ -1,0 +1,42 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Caption one image",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/image_cap.py",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Captioning web app",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/image_captioning_app.py",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Hello Gradio",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/hello_gradio.py",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Caption a web page",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/url_captioner.py",
+      "args": ["${input:pageUrl}"],
+      "cwd": "${workspaceFolder}"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "pageUrl",
+      "type": "promptString",
+      "description": "Web page address",
+      "default": "http://127.0.0.1:8000/"
+    }
+  ]
+}
