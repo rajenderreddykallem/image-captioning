@@ -1,5 +1,7 @@
 # Image captioning with BLIP
 
+Generate text captions for images with the pretrained BLIP model from Hugging Face. The project starts with a script that captions one image, then adds a Gradio web app for uploading images and a tool that captions every image on a web page. It runs locally on a CPU, with no API keys needed.
+
 ## Files, in learning order
 
 | File | What it teaches |
